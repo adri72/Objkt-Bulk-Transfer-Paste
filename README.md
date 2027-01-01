@@ -18,6 +18,6 @@ The script checks tz1–tz4 and KT1 address checksums, duplicates and the displa
 
 ## Updates
 
-Both metadata URLs point to the script on main. Increment @version for each release. Private GitHub access may not carry over to background checks. If updates fail, repeat the manual upgrade above. Never embed a token or expiring download link in the script.
+With automatic updates enabled, Tampermonkey checks GitHub for newer versions of the script and downloads them when available.
 
 [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
