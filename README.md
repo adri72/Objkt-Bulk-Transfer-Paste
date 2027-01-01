@@ -1,6 +1,6 @@
 # Objkt Bulk Transfer Paste
 
-Paste a column of Tezos addresses into [Objkt](https://objkt.com) to prepare a transfer of **one edition per recipient**. The script fills the form only. It never clicks Transfer tokens or signs a transaction.
+Paste a column of Tezos addresses into the [Objkt](https://objkt.com) NFT transfer dialog "Recipients" field to prepare a bulk transfer of **one edition per recipient**. The script fills the form only. It never clicks Transfer tokens or signs a transaction.
 
 ## Install or upgrade
 
@@ -10,11 +10,11 @@ Paste a column of Tezos addresses into [Objkt](https://objkt.com) to prepare a t
 
 ## Use
 
-Open a fresh English-language Transfer dialog for a single token. Paste two or more raw addresses into the first empty Recipient field. Use one per line, or separate with commas, semicolons or whitespace. No headers, amounts or .tez names. Single-address pastes are unchanged.
+Open a NFT Transfer dialog and paste two or more raw addresses into the first empty Recipient field. Use one per line, or separate with commas, semicolons or whitespace. No headers, amounts or .tez names. Single-address pastes are unchanged.
 
 The script checks tz1–tz4 and KT1 address checksums, duplicates and the displayed owned balance. Wait for completion without editing the form. If it stops, discard the partial draft and reopen Transfer before retrying.
 
-**Check each destination, quantity and batch total in Objkt and your wallet before approving.** A valid checksum does not verify ownership. Start with two addresses. The author has tested the fill workflow with over 100 recipients; this is not a transaction size guarantee.
+**Check each destination, quantity and batch total in Objkt and your wallet before approving.** A valid checksum does not verify ownership. 
 
 ## Updates
 
