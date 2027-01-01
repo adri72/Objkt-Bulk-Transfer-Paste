@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         Objkt Bulk Paste
 // @namespace    adriano.local
-// @version      1.1.0
+// @version      1.1.1
 // @license      MIT
 // @author       Adriano C
-// @updateURL    https://github.com/adri72/Objkt-Bulk-Transfer-Paste/raw/refs/heads/main/Objkt-Bulk-Paste.user.js
-// @downloadURL  https://github.com/adri72/Objkt-Bulk-Transfer-Paste/raw/refs/heads/main/Objkt-Bulk-Paste.user.js
+// @updateURL    https://github.com/adri72/Objkt-Bulk-Transfer-Paste/raw/refs/heads/main/Objkt-Bulk-Transfer-Paste.user.js
+// @downloadURL  https://github.com/adri72/Objkt-Bulk-Transfer-Paste/raw/refs/heads/main/Objkt-Bulk-Transfer-Paste.user.js
 // @description  Paste multiple Tezos addresses into the first empty recipient field. Review and transfer manually.
 // @match        https://objkt.com/*
 // @noframes
