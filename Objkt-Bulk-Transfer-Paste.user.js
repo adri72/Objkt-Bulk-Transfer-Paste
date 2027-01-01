@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Objkt Bulk Paste
+// @name         Objkt Bulk Transfer Paste
 // @namespace    adriano.local
 // @version      1.1.1
 // @license      MIT
